@@ -1,0 +1,1 @@
+What is JVM?;Java Virtual Machine;Java Visual Machine;Java Virtual Mechanism;Java Visual Mechanism;1
